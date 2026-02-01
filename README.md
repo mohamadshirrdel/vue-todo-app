@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # todos
 
 ## Project setup
@@ -22,3 +23,6 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+=======
+# vue-todo-app
+>>>>>>> f6bcf96228a355f6284e8ebe3577cd1fba1faae7
