@@ -1,28 +1,22 @@
-<<<<<<< HEAD
-# todos
+# Vue-TODO-App
 
-## Project setup
-```
-npm install
-```
+---
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+<p>This is (Todo) web app created by vue and with darg and drop list</p>
 
-### Compiles and minifies for production
-```
-npm run build
-```
+---
 
-### Lints and fixes files
-```
-npm run lint
-```
+## Lists
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
-=======
-# vue-todo-app
->>>>>>> f6bcf96228a355f6284e8ebe3577cd1fba1faae7
+1. Vue.js
+
+---
+
+- FrontEnd
+  - JavaScript
+  - Html
+  - Css
+
+## Images
+
+<img src="https://www.svgrepo.com/show/353925/javascript.svg" width="40" height="40" alt="JavaScript"><img src="https://www.svgrepo.com/show/4522228/html-5.svg" width="40" height="40" alt="HTML5"><img src="https://www.svgrepo.com/show/452185/css-3.svg" width="40" height="40" alt="CSS3">
